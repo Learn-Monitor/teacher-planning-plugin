@@ -1,13 +1,13 @@
-package com.example.plugin;
+package de.igslandstuhl.database.teacherplanning;
 
 import de.igslandstuhl.database.plugins.Plugin;
 
-public class ExamplePlugin extends Plugin {
-    private ExamplePluginConfig config;
+public class TeacherPlanningPlugin extends Plugin {
+    private TeacherPlanningPluginConfig config;
 
     @Override
     protected void onLoad() {
-        config = new ExamplePluginConfig(this);
+        config = new TeacherPlanningPluginConfig(this);
         getLogger().info("Example plugin loaded.");
     }
 
@@ -18,7 +18,7 @@ public class ExamplePlugin extends Plugin {
     protected void onDisable() {}
 
     @Override
-    public ExamplePluginConfig getConfig() {
+    public TeacherPlanningPluginConfig getConfig() {
         return config;
     }
 }

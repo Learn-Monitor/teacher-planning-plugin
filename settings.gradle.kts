@@ -1,1 +1,1 @@
-rootProject.name = "example-plugin"
+rootProject.name = "teacher-planning-plugin"

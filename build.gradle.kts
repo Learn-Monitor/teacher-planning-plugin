@@ -33,7 +33,7 @@ java {
 
 tasks.withType<Jar> {
     manifest {
-        attributes["Implementation-Title"] = "Example Plugin"
+        attributes["Implementation-Title"] = "Teacher Planning Plugin"
         attributes["Implementation-Version"] = project.version
     }
 }

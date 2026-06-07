@@ -1,4 +1,4 @@
-id: example_plugin
-name: Example Plugin
-description: This is an example plugin
-main: com.example.plugin.ExamplePlugin
+id: teacher_planning_plugin
+name: Teacher Planning Plugin
+description: Adds views for teachers to add topics and tasks to the database.
+main: de.igslandstuhl.database.teacherplanning.TeacherPlanningPlugin
