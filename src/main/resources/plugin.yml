@@ -1,4 +1,8 @@
-id: teacher_planning_plugin
+id: teacher-planning-plugin
 name: Teacher Planning Plugin
 description: Adds views for teachers to add topics and tasks to the database.
 main: de.igslandstuhl.database.teacherplanning.TeacherPlanningPlugin
+depends:
+ - plugin-loader
+ - permission-manager
+apiVersion: 1
