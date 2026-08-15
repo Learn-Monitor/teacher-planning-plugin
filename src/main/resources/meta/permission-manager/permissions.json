@@ -1,0 +1,23 @@
+{
+    "generic": [
+        {
+            "name": "manage_topics.$subject",
+            "description": "Allows viewing the manage_topics page, as well as modifying the topics for this subject. Necessary for teachers interacting with the teacher planning plugin.",
+            "paths": [
+                "/manage_topics"
+            ],
+            "post_restrictions": [
+                {
+                    "type": "subject",
+                    "restriction": "is.$subject",
+                    "field_missing_behavior": "grant"
+                }
+            ],
+            "depends": [
+                "standard_files"
+            ],
+            "default": "admin",
+            "generate_generic": true
+        }
+    ]
+}

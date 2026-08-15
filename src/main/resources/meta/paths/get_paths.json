@@ -1,0 +1,9 @@
+{
+    "/manage_topics": {
+        "type": "GET",
+        "handler_type": "TemplatingFileRequestHandler",
+        "namespaces": ["user"],
+        "context": "html",
+        "access_level": "admin"
+    }
+}
