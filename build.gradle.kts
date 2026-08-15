@@ -21,7 +21,7 @@ dependencies {
     compileOnly("org.slf4j:slf4j-api:2.0.13")
 
     // Only for local debugging:
-    runtimeOnly("io.github.learn-monitor:student-database:v2.0.0")
+    runtimeOnly("io.github.learn-monitor:student-database:v2.0.1")
 
     // test framework (optional)
     testImplementation("org.junit.jupiter:junit-jupiter:5.13.4")
